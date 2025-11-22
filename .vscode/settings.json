@@ -1,0 +1,6 @@
+{
+    // 保存就生效
+    "editor.codeActionsOnSave":{
+        "source.fixAll.eslint": true
+    }
+}
